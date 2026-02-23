@@ -22,3 +22,11 @@ users = [
 @app.get("/users")
 def utilisateurs():
     return users
+
+@app.get("/users/{user_id}")
+def get_user(user_id: int):
+    return {"id": user_id}
+
+@app.get("/search")
+def search(name: str):
+    return {"search": name}
